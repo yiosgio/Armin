@@ -1,0 +1,22 @@
+A Platformer level editor themed around the movie, Minions.
+A minion fighting game, supports up to 2 players
+A platformer remixed off a random minion scratch project
+A platformer, Mini-Bob, Redone to a brand new game.
+It's a boxing minion game, what else?
+This Game uses the mouse and keyboard at the same time, Make sure to check settings to select the right device since this game has literally 3 devices.
+Click the minion, and get upgrades to grow your Minion City.
+Chop down trees to grow your Minion Empire.
+Some Endless Minion-Themed mini-games
+Defend your treasure against the evil team of Dark Bob!
+Use for creating levels, then transfer to minion multiverse since that game is bit buggy with tile placement.
+The Minions have been corrupted, Save them before dark bob again takes over the world!
+Race other minions in this game, This game is on the list to be redone.
+Only made this game since i had another era and i haven't seen it in a while, This is a RPG game themed around Undertale. (called a UTMM)
+Inspired by the mobile title, Minion Rush, This game is on the list to be redone.
+Play music from our various games, This game is on the list to be REMOVED.
+Use when you try the website on any device, super important for testing keybinds and more!
+Download scratch projects onto your device that then can be loaded into our Scratch Project Player.
+Designed with ease, you can play just about any scratch project, including local files!
+This game features yiosgio, our website's mascot, in this adventure she has to face hazards beyond her control. can she save the day?
+Look, i only made this game because a "friend" of mine is working on his own alphabet lore game in godot, i am making mine in scratch. Come try the demo and see if you like it!
+This lets you sign into a "yiosgio era" account which can give you perks and so much more!
