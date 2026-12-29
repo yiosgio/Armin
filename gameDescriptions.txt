@@ -1,7 +1,7 @@
 A Platformer level editor themed around the movie, Minions.
 A minion fighting game, supports up to 2 players
-A platformer remixed off a random minion scratch project
-A platformer, Mini-Bob, Redone to a brand new game.
+Fight many villains, and solve the puzzles on the go! (Frequently played)
+Jump through 2 worlds, filled with hazards on the way to stop dark bob!
 It's a boxing minion game, what else?
 This Game uses the mouse and keyboard at the same time, Make sure to check settings to select the right device since this game has literally 3 devices.
 Click the minion, and get upgrades to grow your Minion City.
@@ -19,4 +19,5 @@ Download scratch projects onto your device that then can be loaded into our Scra
 Designed with ease, you can play just about any scratch project, including local files!
 This game features yiosgio, our website's mascot, in this adventure she has to face hazards beyond her control. can she save the day?
 Look, i only made this game because a "friend" of mine is working on his own alphabet lore game in godot, i am making mine in scratch. Come try the demo and see if you like it!
-This lets you sign into a "yiosgio era" account which can give you perks and so much more!
+Create an account with "The Yiosgio era" to gain cool rewards, and play online games!
+Download our games offline for iOS. Note this tool WILL only work on phones.
